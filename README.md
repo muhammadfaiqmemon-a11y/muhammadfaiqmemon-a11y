@@ -48,13 +48,6 @@
 | Image Recognition (LBP) | Texture-based image recognition using Local Binary Patterns | Python, OpenCV, NumPy |
 | Movie Ticket Booking App | GUI booking system with seat selection and receipt generation | Java, JavaFX |
 
-### GitHub stats
+### GitHub streak
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadfaiqmemon-a11y&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadfaiqmemon-a11y&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=muhammadfaiqmemon-a11y&theme=github-compact&hide_border=true" alt="Contribution graph" />
-</p>
+<p align="center"><img src="https://streak-stats.demolab.com?user=muhammadfaiqmemon-a11y&theme=github-dark-blue&hide_border=true" alt="GitHub streak" /></p>
