@@ -17,6 +17,7 @@
 - 🎓 Computer Science student at **Iqra University**, Karachi (2024 – 2028)
 - 📊 Interested in **data analysis**: cleaning, exploring and visualizing data to support decisions
 - 🖥️ Building **desktop applications** in Python (Tkinter) and Java (JavaFX)
+- 💻 Skilled in .NET and ASP.NET Core, with an interest in building modern, scalable web applications.
 - 👁️ Exploring **computer vision** with OpenCV
 - 🏅 Certified: **NASA Open Science 101**, **HP LIFE Data Science & Analytics**, **Outskill Generative AI Mastermind**
 - 🌱 Open to internships, learning opportunities and collaborations
